@@ -1,0 +1,12 @@
+ultralytics>=8.3.0
+opencv-python>=4.8
+numpy
+pyttsx3
+matplotlib
+pyyaml
+# Optionnel : seulement pour l'option --liveness (objet réel vs photo)
+transformers>=4.40
+pillow
+# Optionnel : téléchargement du dataset Hugging Face
+datasets
+huggingface_hub
